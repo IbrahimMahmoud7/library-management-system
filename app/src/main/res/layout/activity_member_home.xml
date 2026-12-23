@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/member_home_root" android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:background="@color/navy">
+<TextView android:id="@+id/tv_member_welcome" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:textSize="26sp" android:textStyle="bold"/>
+<TextView android:id="@+id/tv_member_id" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white"/>
+</LinearLayout>
+<TextView  android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:layout_marginBottom="12dp" android:text="@string/member_books_title" android:textAppearance="@style/TextAppearance.App.Headline"/>
+<LinearLayout android:id="@+id/list_member_books" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.App.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+<TextView  android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/member_loans_title" android:textAppearance="@style/TextAppearance.App.Title"/>
+<TextView android:id="@+id/tv_member_loans" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="8dp" android:textAlignment="viewStart"/>
+</LinearLayout></com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.App.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+<TextView  android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/member_reservations_title" android:textAppearance="@style/TextAppearance.App.Title"/>
+<TextView android:id="@+id/tv_member_reservations" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="8dp" android:textAlignment="viewStart"/>
+</LinearLayout></com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.App.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+<TextView  android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/member_purchases_title" android:textAppearance="@style/TextAppearance.App.Title"/>
+<TextView android:id="@+id/tv_member_purchases" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="8dp" android:textAlignment="viewStart"/>
+</LinearLayout></com.google.android.material.card.MaterialCardView>
+<com.google.android.material.button.MaterialButton android:id="@+id/btn_member_logout" style="@style/Widget.App.Button.Outlined" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="24dp" android:text="@string/btn_logout"/>
+</LinearLayout>
+</ScrollView>

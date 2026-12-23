@@ -1,0 +1,265 @@
+<resources>
+    <string name="app_name">إدارة المكتبة</string>
+
+    <!-- تسجيل الدخول -->
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="login_subtitle">لأمين المكتبة</string>
+    <string name="login_member_title">تسجيل دخول الأعضاء</string>
+    <string name="login_member_subtitle">للأعضاء فقط</string>
+    <string name="hint_username">اسم المستخدم</string>
+    <string name="hint_password">كلمة المرور</string>
+    <string name="btn_login">دخول</string>
+    <string name="error_username_required">اكتب اسم المستخدم</string>
+    <string name="error_password_required">اكتب كلمة المرور</string>
+    <string name="error_login_failed">اسم المستخدم أو كلمة المرور غلط</string>
+
+    <!-- الرئيسية -->
+    <string name="welcome">أهلًا، %1$s</string>
+    <string name="member_id_display">رقم العضوية: %1$d</string>
+    <string name="stat_titles">عنوان كتاب</string>
+    <string name="stat_members">عضو</string>
+    <string name="stat_active">استعارة جارية</string>
+    <string name="stat_overdue">متأخر</string>
+    <string name="btn_books">الكتب</string>
+    <string name="btn_members">الأعضاء</string>
+    <string name="btn_loans">الاستعارة والإرجاع</string>
+    <string name="btn_reservations">الحجوزات</string>
+    <string name="btn_overdue">المتأخرات والغرامات</string>
+    <string name="btn_reports">التقارير</string>
+    <string name="btn_logout">تسجيل الخروج</string>
+    <string name="coming_soon">الشاشة دي هنبنيها في الخطوة الجاية</string>
+
+    <!-- الكتب -->
+    <string name="search_hint">ابحث بالعنوان أو المؤلف أو الـ ISBN</string>
+    <string name="add_book">إضافة كتاب</string>
+    <string name="edit_book">تعديل كتاب</string>
+    <string name="books_empty">مفيش كتب لسه. اضغط "إضافة كتاب" عشان تبدأ</string>
+    <string name="books_no_results">مفيش نتايج للبحث ده</string>
+    <string name="no_authors">من غير مؤلف</string>
+    <string name="isbn_label">ISBN: %1$s</string>
+    <string name="copies_label">متاح %1$d من %2$d</string>
+    <string name="not_available">غير متاح حاليًا</string>
+    <string name="hint_title">عنوان الكتاب</string>
+    <string name="hint_isbn">ISBN (اختياري)</string>
+    <string name="hint_year">سنة النشر (اختياري)</string>
+    <string name="hint_copies">عدد النسخ</string>
+    <string name="hint_category">التصنيف</string>
+    <string name="hint_authors">المؤلفين (افصل بينهم بفاصلة)</string>
+    <string name="no_category">من غير تصنيف</string>
+    <string name="new_category">+ تصنيف جديد</string>
+    <string name="category_name_hint">اسم التصنيف</string>
+    <string name="category_exists">التصنيف ده موجود قبل كده</string>
+    <string name="add">إضافة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="saved">اتحفظ</string>
+    <string name="deleted">اتحذف</string>
+    <string name="delete">حذف</string>
+    <string name="delete_book">حذف الكتاب</string>
+    <string name="delete_confirm">متأكد إنك عايز تحذف الكتاب ده؟ مينفعش تتراجع عن ده.</string>
+    <string name="error_title_required">اكتب عنوان الكتاب</string>
+    <string name="error_copies_invalid">اكتب عدد نسخ صحيح (1 أو أكتر)</string>
+    <string name="error_year_invalid">اكتب سنة من 4 أرقام، زي 2008</string>
+    <string name="error_isbn_exists">الـ ISBN ده مستخدم لكتاب تاني</string>
+    <string name="error_copies_less_than_borrowed">العدد أقل من النسخ المستعارة حاليًا</string>
+    <string name="error_save_failed">تعذّر الحفظ</string>
+    <string name="error_delete_has_loans">مينفعش تحذف كتاب عليه استعارات أو حجوزات أو مبيعات أو مشتريات</string>
+
+    <!-- عام -->
+    <string name="back">رجوع</string>
+    <string name="ok">تمام</string>
+    <string name="admin_only">الشاشة دي للأدمن بس</string>
+    <string name="hint_member">العضو</string>
+    <string name="hint_book">الكتاب</string>
+    <string name="hint_book_available">الكتاب (المتاح بس)</string>
+    <string name="pick_member">اختار العضو من القايمة</string>
+    <string name="pick_book">اختار الكتاب من القايمة</string>
+    <string name="member_label">العضو: %1$s</string>
+
+    <!-- الأعضاء -->
+    <string name="member_search_hint">ابحث بالاسم أو التليفون أو الإيميل</string>
+    <string name="add_member">إضافة عضو</string>
+    <string name="edit_member">تعديل عضو</string>
+    <string name="members_empty">مفيش أعضاء لسه. اضغط "إضافة عضو"</string>
+    <string name="joined_on">انضم في %1$s</string>
+    <string name="hint_name">الاسم</string>
+    <string name="hint_phone">التليفون (اختياري)</string>
+    <string name="hint_email">الإيميل (اختياري)</string>
+    <string name="error_name_required">اكتب اسم العضو</string>
+    <string name="error_phone_invalid">رقم التليفون مش صحيح</string>
+    <string name="error_email_invalid">الإيميل مش صحيح</string>
+    <string name="delete_member">حذف العضو</string>
+    <string name="delete_member_confirm">متأكد إنك عايز تحذف العضو ده؟ مينفعش تتراجع عن ده.</string>
+    <string name="error_member_has_history">مينفعش تحذف عضو عنده استعارات أو حجوزات أو مبيعات سابقة</string>
+
+    <!-- الاستعارة والإرجاع -->
+    <string name="issue_loan">تسجيل الاستعارة</string>
+    <string name="loan_issued">اتسجلت الاستعارة</string>
+    <string name="active_loans">الاستعارات الجارية</string>
+    <string name="no_active_loans">مفيش استعارات جارية دلوقتي</string>
+    <string name="return_book">إرجاع</string>
+    <string name="return_done">اتسجل الإرجاع</string>
+    <string name="return_fine_msg">الكتاب اتأخر، والغرامة %1$s جنيه. هتلاقيها في شاشة المتأخرات والغرامات.</string>
+    <string name="due_on">الاستحقاق: %1$s</string>
+    <string name="due_late">متأخر • الاستحقاق: %1$s</string>
+
+    <!-- الحجوزات -->
+    <string name="reserve">حجز الكتاب</string>
+    <string name="reserved">اتسجل الحجز</string>
+    <string name="pending_reservations">الحجوزات المعلّقة</string>
+    <string name="no_reservations">مفيش حجوزات معلّقة</string>
+    <string name="fulfill">تنفيذ (استعارة)</string>
+    <string name="cancel_reservation">إلغاء الحجز</string>
+    <string name="reservation_cancelled">اتلغى الحجز</string>
+    <string name="reserved_on">حُجز في %1$s</string>
+    <string name="book_available_now">الكتاب متاح دلوقتي</string>
+    <string name="book_not_yet">الكتاب لسه مش متاح</string>
+
+    <!-- المتأخرات والغرامات -->
+    <string name="overdue_header">الكتب المتأخرة</string>
+    <string name="no_overdue">لا توجد كتب متأخرة</string>
+    <string name="days_late_fine">متأخر %1$d يوم • الغرامة لحد دلوقتي: %2$s جنيه</string>
+    <string name="fines_header">الغرامات غير المدفوعة (الإجمالي %1$s جنيه)</string>
+    <string name="no_fines">مفيش غرامات غير مدفوعة</string>
+    <string name="fine_amount">غرامة %1$s جنيه</string>
+    <string name="mark_paid">تم الدفع</string>
+    <string name="fine_paid">اتسجل الدفع</string>
+
+    <!-- التقارير -->
+    <string name="rep_summary_title">ملخص المكتبة</string>
+    <string name="rep_top_books">أكتر الكتب استعارة</string>
+    <string name="rep_top_members">أنشط الأعضاء</string>
+    <string name="rep_titles">عدد العناوين: %1$d</string>
+    <string name="rep_copies">إجمالي النسخ: %1$d</string>
+    <string name="rep_members">عدد الأعضاء: %1$d</string>
+    <string name="rep_active">استعارات جارية: %1$d</string>
+    <string name="rep_overdue">كتب متأخرة: %1$d</string>
+    <string name="rep_fines">غرامات غير مدفوعة: %1$s جنيه</string>
+    <string name="times">%1$d مرة</string>
+    <string name="no_loans_yet">لسه مفيش استعارات</string>
+
+    <!-- سجل الاستعارات -->
+    <string name="btn_history">سجل الاستعارات</string>
+    <string name="history_search_hint">ابحث باسم الكتاب أو العضو</string>
+    <string name="history_empty">لسه مفيش استعارات في السجل</string>
+    <string name="borrowed_on">استُعير في %1$s</string>
+    <string name="returned_on">اترجّع في %1$s</string>
+    <string name="still_out">لسه مع العضو</string>
+    <string name="fine_unpaid_label">غرامة %1$s جنيه (غير مدفوعة)</string>
+    <string name="fine_paid_label">غرامة %1$s جنيه (مدفوعة)</string>
+
+    <!-- لوحة الأدمن -->
+    <string name="dash_books_title">إجمالي الكتب</string>
+    <string name="dash_books_sub">%1$d كتاب في المكتبة</string>
+    <string name="dash_members_title">إجمالي الأعضاء</string>
+    <string name="dash_members_sub">%1$d عضو مسجّل</string>
+    <string name="dash_overdue_title">الكتب المتأخرة</string>
+    <string name="dash_overdue_sub">%1$d كتاب متأخر</string>
+    <string name="btn_manage">إدارة</string>
+    <string name="btn_view">عرض</string>
+
+    <string name="dash_loans_title">الاستعارة والإرجاع</string>
+    <string name="dash_loans_sub">%1$d استعارة جارية</string>
+    <string name="dash_reservations_title">الحجوزات</string>
+    <string name="dash_reservations_sub">%1$d حجز معلّق</string>
+    <string name="dash_history_title">سجل الاستعارات</string>
+    <string name="dash_history_sub">كل الاستعارات الجارية والمرجّعة</string>
+    <string name="dash_reports_title">التقارير</string>
+    <string name="dash_reports_sub">إحصائيات وأرقام المكتبة</string>
+    <string name="btn_open">فتح</string>
+
+    <!-- رسائل الأخطاء القادمة من قاعدة البيانات -->
+    <string name="err_book_available">الكتاب متاح حاليًا، سجّل استعارة مباشرة</string>
+    <string name="err_already_reserved">العضو حاجز الكتاب ده بالفعل</string>
+    <string name="err_has_active_loan">العضو مستعير الكتاب ده حاليًا</string>
+    <string name="err_reserve_failed">تعذّر الحجز</string>
+    <string name="err_no_copies">مفيش نسخ متاحة من الكتاب</string>
+    <string name="err_copies_reserved">النسخ المتاحة محجوزة لأعضاء تانيين</string>
+    <string name="err_max_loans">العضو وصل للحد الأقصى من الاستعارات</string>
+    <string name="err_already_borrowed">العضو مستعير الكتاب ده بالفعل</string>
+    <string name="err_reservation_missing">الحجز مش موجود أو اتنفذ قبل كده</string>
+    <string name="option_available">(متاح %1$d)</string>
+
+    <!-- البيع والشراء / Sales & purchases -->
+    <string name="dash_sales_title">بيع الكتب</string>
+    <string name="dash_sales_sub">إجمالي المبيعات %1$s جنيه</string>
+    <string name="dash_purchases_title">شراء الكتب</string>
+    <string name="dash_purchases_sub">إجمالي المشتريات %1$s جنيه</string>
+    <string name="sell">تسجيل البيع</string>
+    <string name="sale_done">اتسجل البيع</string>
+    <string name="recent_sales">آخر المبيعات</string>
+    <string name="no_sales">لسه مفيش مبيعات</string>
+    <string name="hint_customer">العميل</string>
+    <string name="pick_customer">اختار العميل من القايمة</string>
+    <string name="walk_in">عميل عادي (غير مسجّل)</string>
+    <string name="customer_label">العميل: %1$s</string>
+    <string name="sale_line">%1$d × %2$s جنيه = %3$s جنيه</string>
+    <string name="sold_on">اتباع في %1$s</string>
+    <string name="hint_quantity">الكمية</string>
+    <string name="hint_unit_price">سعر الوحدة (جنيه)</string>
+    <string name="hint_unit_cost">تكلفة الوحدة (جنيه)</string>
+    <string name="buy">تسجيل الشراء</string>
+    <string name="purchase_done">اتسجل الشراء واتحدّث المخزون</string>
+    <string name="recent_purchases">آخر المشتريات</string>
+    <string name="no_purchases">لسه مفيش مشتريات</string>
+    <string name="hint_supplier">المورّد</string>
+    <string name="pick_supplier">اختار المورّد من القايمة</string>
+    <string name="new_supplier">+ مورّد جديد</string>
+    <string name="supplier_name_hint">اسم المورّد</string>
+    <string name="supplier_phone_hint">التليفون (اختياري)</string>
+    <string name="supplier_exists">المورّد ده موجود قبل كده</string>
+    <string name="supplier_label">المورّد: %1$s</string>
+    <string name="bought_on">اتشرى في %1$s</string>
+    <string name="hint_price">سعر البيع (جنيه، اختياري)</string>
+    <string name="error_price_invalid">اكتب سعر صحيح</string>
+    <string name="rep_sales">إيرادات المبيعات: %1$s جنيه</string>
+    <string name="rep_purchases">تكلفة المشتريات: %1$s جنيه</string>
+    <string name="err_qty_invalid">اكتب كمية صحيحة (1 أو أكتر)</string>
+    <string name="err_price_invalid">اكتب سعر صحيح</string>
+    <string name="err_sale_stock">النسخ المتاحة مش كفاية للبيع</string>
+    <string name="err_sale_failed">تعذّر تسجيل البيع</string>
+    <string name="err_purchase_failed">تعذّر تسجيل الشراء</string>
+    <string name="login_member_toggle">دخول كعضو</string>
+    <string name="login_staff_toggle">دخول كأدمن / أمين مكتبة</string>
+    <string name="member_id_hint">رقم العضوية</string>
+    <string name="member_login_failed">رقم العضوية أو كلمة المرور غير صحيحة</string>
+    <string name="member_home_title">الصفحة الرئيسية للعضو</string>
+    <string name="member_books_title">كتب المكتبة</string>
+    <string name="member_loans_title">استعاراتي الحالية</string>
+    <string name="member_reservations_title">حجوزاتي</string>
+    <string name="member_no_loans">ليس لديك استعارات حالية.</string>
+    <string name="member_no_reservations">ليس لديك حجوزات.</string>
+    <string name="member_initial_password">كلمة المرور الأولية هي رقم العضوية. احتفظ بها بشكل آمن.</string>
+
+    <string name="signup_title">إنشاء حساب عضو</string>
+    <string name="signup_subtitle">سجّل حسابك لاستخدام المكتبة كعضو.</string>
+    <string name="signup_name">الاسم بالكامل</string>
+    <string name="signup_email">البريد الإلكتروني</string>
+    <string name="signup_phone">رقم الهاتف</string>
+    <string name="signup_confirm_password">تأكيد كلمة المرور</string>
+    <string name="signup_create_account">إنشاء الحساب</string>
+    <string name="signup_back_login">العودة لتسجيل الدخول</string>
+    <string name="signup_link">عضو جديد؟ أنشئ حسابًا</string>
+    <string name="signup_email_invalid">أدخل بريدًا إلكترونيًا صحيحًا</string>
+    <string name="signup_phone_invalid">أدخل رقم هاتف صحيحًا</string>
+    <string name="signup_password_short">كلمة المرور يجب ألا تقل عن 6 أحرف</string>
+    <string name="signup_password_mismatch">كلمتا المرور غير متطابقتين</string>
+    <string name="signup_failed">تعذّر إنشاء الحساب. حاول مرة أخرى.</string>
+    <string name="signup_success_member_id">تم إنشاء الحساب! رقم عضويتك هو %1$d</string>
+
+    <!-- Member self-service -->
+    <string name="member_catalog_reserve_title">تصفح الكتب واطلب حجز كتاب</string>
+    <string name="member_book_available">النسخ المتاحة: %1$d</string>
+    <string name="member_reservation_requested">تم إرسال طلب الحجز. أمين المكتبة سيؤكده.</string>
+    <string name="member_purchases_title">الكتب التي اشتريتها</string>
+    <string name="member_no_purchases">لا توجد مشتريات مسجلة لك حتى الآن.</string>
+    <string name="purchased_on">تاريخ الشراء: %1$s</string>
+    <string name="err_book_missing">هذا الكتاب لم يعد موجودًا في قائمة المكتبة</string>
+    <string name="borrow">استعارة</string>
+    <string name="price_label">%1$.0f ج.م</string>
+    <string name="buy_confirm">تشتري نسخة بـ %1$.0f ج.م؟ الدفع في المكتبة.</string>
+    <string name="buy_done">تم تسجيل الشراء</string>
+    <string name="status_pending">قيد الانتظار</string>
+    <string name="status_fulfilled">تمت الموافقة</string>
+    <string name="status_cancelled">ملغي</string>
+</resources>

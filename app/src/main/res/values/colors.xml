@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ألوان التصميم (UI Design) -->
+    <color name="navy">#183B65</color>
+    <color name="navy_light">#E8EEF6</color>
+    <color name="page_bg">#F4F5F9</color>
+    <color name="ink">#1B2A3D</color>
+    <color name="ink_muted">#5B6B80</color>
+    <color name="outline">#D5DDE8</color>
+    <color name="red">#DC2626</color>
+    <color name="amber">#F59E0B</color>
+</resources>

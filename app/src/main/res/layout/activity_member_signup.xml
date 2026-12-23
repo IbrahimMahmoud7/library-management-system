@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/signup_title" android:textAppearance="?attr/textAppearanceHeadlineMedium" android:paddingBottom="8dp"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/signup_subtitle" android:paddingBottom="20dp"/>
+  <com.google.android.material.textfield.TextInputLayout android:id="@+id/signup_til_name" style="@style/Widget.App.TextInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/signup_name">
+   <com.google.android.material.textfield.TextInputEditText android:id="@+id/signup_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName" android:maxLines="1"/>
+  </com.google.android.material.textfield.TextInputLayout>
+  <com.google.android.material.textfield.TextInputLayout android:id="@+id/signup_til_email" style="@style/Widget.App.TextInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="@string/signup_email">
+   <com.google.android.material.textfield.TextInputEditText android:id="@+id/signup_email" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress" android:maxLines="1"/>
+  </com.google.android.material.textfield.TextInputLayout>
+  <com.google.android.material.textfield.TextInputLayout android:id="@+id/signup_til_phone" style="@style/Widget.App.TextInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="@string/signup_phone">
+   <com.google.android.material.textfield.TextInputEditText android:id="@+id/signup_phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="phone" android:maxLines="1"/>
+  </com.google.android.material.textfield.TextInputLayout>
+  <com.google.android.material.textfield.TextInputLayout android:id="@+id/signup_til_password" style="@style/Widget.App.TextInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="@string/hint_password" app:endIconMode="password_toggle">
+   <com.google.android.material.textfield.TextInputEditText android:id="@+id/signup_password" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword" android:maxLines="1"/>
+  </com.google.android.material.textfield.TextInputLayout>
+  <com.google.android.material.textfield.TextInputLayout android:id="@+id/signup_til_confirm" style="@style/Widget.App.TextInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="@string/signup_confirm_password" app:endIconMode="password_toggle">
+   <com.google.android.material.textfield.TextInputEditText android:id="@+id/signup_confirm" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword" android:maxLines="1"/>
+  </com.google.android.material.textfield.TextInputLayout>
+  <com.google.android.material.button.MaterialButton android:id="@+id/btn_create_account" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="22dp" android:text="@string/signup_create_account"/>
+  <com.google.android.material.button.MaterialButton android:id="@+id/btn_signup_back" style="@style/Widget.App.Button.Text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/signup_back_login"/>
+ </LinearLayout>
+</ScrollView>
